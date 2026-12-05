@@ -4,7 +4,7 @@ Proyecto integrado del curso **Lenguajes Interpretados (202037696)** de la Unive
 
 El repositorio reúne los módulos de control y los diccionarios de datos desarrollados en las **Tareas 2 y 3**, integrados en un sistema modular y normalizados bajo el estándar **PEP 8** en el marco del **Aprendizaje Basado en Retos (ABR)**.
 
-> **Nota de participación:** Debido a la falta de respuesta oportuna de los demás integrantes para realizar la integración colaborativa en GitHub, el estudiante **Heiber Alexis Vega Prada** asume la totalidad de los roles técnicos y presenta el desarrollo completo de manera individual.
+> **Nota de participación:** Debido a la falta de respuesta oportuna de los demás integrantes para realizar la integración colaborativa en GitHub, yo  **Heiber Alexis Vega Prada** en calidad de estudiante asumo la totalidad de los roles técnicos y presenta el desarrollo completo de manera individual.
 
 ## Integrante y roles asumidos
 
